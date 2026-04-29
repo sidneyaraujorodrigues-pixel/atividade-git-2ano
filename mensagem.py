@@ -5,3 +5,7 @@ idade = 15
 
 print("Meu nome é", nome)
 print("Tenho", idade, "anos")
+nome = input("Digite seu nome: ")
+idade = input("Digite sua idade: ")
+
+print("Olá", nome, "! Você tem", idade, "anos.")
