@@ -1,1 +1,1 @@
-# atividade-git-2ano
+print("Olá, estou aprendendo Python!")
