@@ -1,17 +1,9 @@
-print("Olá, estou aprendendo Python!")
-print("Meu nome é João e tenho 15 anos")
-nome = "João"
-idade = 15
 
-print("Meu nome é", nome)
-print("Tenho", idade, "anos")
-nome = input("Digite seu nome: ")
-idade = input("Digite sua idade: ")
+numero_secreto = 5
 
-print("Olá", nome, "! Você tem", idade, "anos.")
-n1 = int(input("Digite um número: "))
-n2 = int(input("Digite outro número: "))
+palpite = int(input("Tente adivinhar o número (1 a 10): "))
 
-soma = n1 + n2
-
-print("A soma é:", soma)
+if palpite == numero_secreto:
+    print("Acertou!")
+else:
+    print("Errou! O número era", numero_secreto)
