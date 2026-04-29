@@ -1,9 +1,15 @@
+print("=== Cadastro ===")
 
-numero_secreto = 5
+nome = input("Digite seu nome: ")
+idade = input("Digite sua idade: ")
 
-palpite = int(input("Tente adivinhar o número (1 a 10): "))
+print("\nOlá", nome, "! Você tem", idade, "anos.")
 
-if palpite == numero_secreto:
-    print("Acertou!")
-else:
-    print("Errou! O número era", numero_secreto)
+print("\n=== Soma de números ===")
+
+n1 = int(input("Digite um número: "))
+n2 = int(input("Digite outro número: "))
+
+soma = n1 + n2
+
+print("Resultado da soma:", soma)
